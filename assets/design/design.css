@@ -723,3 +723,12 @@ a.scard--article h3 { margin: var(--sp-4) var(--sp-6) 0; font-family: var(--font
 /* text beside a picture between the stacking point and 1280: the text wraps longer while the frame narrows, so there the
    frame grows to the row's height (the tall file, cover) and the text governs the row; never shorter than its own shape */
 @media (min-width: 1025px) and (max-width: 1280px) { .cols > .frame--portrait { min-height: 100%; } }
+
+/* ---------- Round 7 review (Christian, 3 Dec): long text pages (the legal pages) and a two-card service grid ---------- */
+.longform { max-width: calc(var(--measure) + var(--sp-12)); }
+.longform .prose { max-width: none; }
+.longform h2 { font-size: var(--fs-xl); line-height: 1.3; }
+.longform .prose > * + h2 { margin-top: var(--sp-7); }
+.sgrid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 1024px) { .longform { max-width: none; } }
+@media (max-width: 640px) { .sgrid--2 { grid-template-columns: 1fr; } }
