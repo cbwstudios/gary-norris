@@ -749,3 +749,7 @@ a.scard--article h3 { margin: var(--sp-4) var(--sp-6) 0; font-family: var(--font
 @media (min-width: 1025px) and (max-width: 1280px) { .frame-cap > .frame { min-height: 100%; } }
 /* pills under a card grid (the sibling section) */
 .sgrid + .pills { margin-top: var(--sp-6); }
+/* ---------- Round 8, the fix run (8 Dec) ---------- */
+/* a plain link in prose on a navy section (the location page's route): the navy ground's own ink, gold on hover */
+.section--navy .link { color: var(--on-navy); }
+.section--navy .link:hover { color: var(--gold); }
